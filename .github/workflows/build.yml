@@ -16,7 +16,7 @@ jobs:
         with:
           gradle-version: "8.7"
       - name: ZIP-i ac
-        run: unzip -o DurakBot24.zip
+        run: unzip -o DurakBot24new.zip
       - name: APK yig
         working-directory: DurakBot24
         run: gradle assembleDebug --no-daemon
